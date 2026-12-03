@@ -54,6 +54,14 @@ Une erreur, une situation à ajouter ? [Ouvrez un ticket](https://github.com/bap
 
 Conçu par le Dr Baptiste Mazas, endocrinologie, diabétologie et nutrition.
 
+## Comment citer
+
+Pour citer Cotation dans un article, une thèse ou un mémoire :
+
+Mazas B. Cotation : la bonne cotation NGAP, en quelques secondes [logiciel en ligne]. 2026. https://github.com/baptistemazas-nutrition/cotation
+
+Le fichier [CITATION.cff](CITATION.cff) donne ces informations dans un format que lisent les gestionnaires de références comme Zotero ; sur GitHub, le bouton « Cite this repository » les met en forme (APA, BibTeX). Le code est archivé à long terme par [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/baptistemazas-nutrition/cotation).
+
 ## Propriété intellectuelle
 
 © 2026 Baptiste Mazas, tous droits réservés. L'outil en ligne est libre d'utilisation pour coter vos consultations. Le code, les textes et le design ne peuvent être ni copiés, ni modifiés, ni redistribués, ni exploités commercialement sans mon accord écrit : voir la [licence](LICENSE).
