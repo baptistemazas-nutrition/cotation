@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Si cet outil vous a servi dans un travail publié, merci de le citer comme indiqué ci-dessous."
+type: software
+title: "Cotation : la bonne cotation NGAP, en quelques secondes"
+abstract: >-
+  Outil en ligne d'aide à la cotation NGAP des consultations, pour les médecins généralistes, pédiatres et spécialistes, en ville comme à l'hôpital, selon la spécialité et le secteur.
+authors:
+  - family-names: Mazas
+    given-names: Baptiste
+repository-code: "https://github.com/baptistemazas-nutrition/cotation"
+url: "https://baptistemazas-nutrition.github.io/cotation/"
+keywords:
+  - NGAP
+  - cotation
+  - consultation
+  - aide à la décision
